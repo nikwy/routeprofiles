@@ -1,0 +1,28 @@
+[
+  {
+    "action": "reject",
+    "network": "udp",
+    "port": [
+        443
+    ]
+  },
+  {
+    "action": "route",
+    "ip_cidr": [
+        "130.255.77.0/24"
+    ],
+    "outbound": "proxy"
+  },
+  {
+    "action": "route",
+    "outbound": "proxy",
+    "rule_set": [
+        "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/google.srs",
+		"https://raw.githubusercontent.com/123jjck/cdn-ip-ranges/main/akamai/akamai_singbox.srs",
+		"https://raw.githubusercontent.com/123jjck/cdn-ip-ranges/main/aws/aws_singbox.srs",
+		"https://raw.githubusercontent.com/123jjck/cdn-ip-ranges/main/cloudflare/cloudflare_singbox.srs",
+		"https://raw.githubusercontent.com/123jjck/cdn-ip-ranges/main/fastly/fastly_singbox.srs",
+		"https://raw.githubusercontent.com/123jjck/cdn-ip-ranges/main/telegram/telegram_singbox.srs"
+    ]
+  }
+]

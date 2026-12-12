@@ -1,0 +1,16 @@
+[
+  {
+    "action": "reject",
+    "network": "udp",
+    "port": [
+        443
+    ]
+  },
+  {
+    "action": "route",
+    "outbound": "direct",
+    "rule_set": [
+        "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/release/sing-box/whitelist.srs"
+    ]
+  }
+]
