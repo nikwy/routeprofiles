@@ -1,0 +1,18 @@
+[
+  {
+    "action": "reject",
+    "network": "udp",
+    "port": [
+        443
+    ]
+  },
+  {
+    "action": "route",
+    "outbound": "proxy",
+    "rule_set": [
+        "https://raw.githubusercontent.com/runetfreedom/russia-blocked-geoip/release/srs/cloudflare.srs",
+		"https://raw.githubusercontent.com/runetfreedom/russia-blocked-geoip/release/srs/google.srs",
+		"https://raw.githubusercontent.com/runetfreedom/russia-blocked-geoip/release/srs/telegram.srs"
+    ]
+  }
+]
